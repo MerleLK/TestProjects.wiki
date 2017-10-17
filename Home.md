@@ -1,2 +1,2 @@
 Welcome to the TestProjects wiki!
-[测试](api/test)
+[测试](test)
